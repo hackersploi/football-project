@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first navbar</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <nav>
+         <ul class="sidebar">
+            <li onclick="close_menu()"><img src="IMG/close_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" class="close-btn"></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Product</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Forum</a></li>
+            <li><a href="#">Login</a></li>
+        </ul>
+        <ul>
+            <li id="logo"><a href="#">HG10</a></li>
+            <li class="hideonmobile"><a href="#">Blog</a></li>
+            <li class="hideonmobile"><a href="#">Product</a></li>
+            <li class="hideonmobile"><a href="#">About</a></li>
+            <li class="hideonmobile"><a href="#">Forum</a></li>
+            <li class="hideonmobile"><a href="#">Login</a></li>
+            <li onclick = "open_menu()"  > <a href="#"><img src="IMG/menu_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="menu" ></a></li>
+        </ul>
+    </nav>
+    <script>
+        const sidebar = document.querySelector(".sidebar")
+        function open_menu(){
+            sidebar.style.display = "flex"
+        }
+        function close_menu(){
+            sidebar.style.display ="none"
+        }
+    </script>
+</body>
+</html>
